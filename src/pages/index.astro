@@ -16,6 +16,8 @@ const services = [
     copy: "Free up your driveway and keep your boat close to home. Outdoor storage for boats on trailers up to 40ft, plus jet skis.",
     image: "/images/boat-hardstand.webp",
     srcset: responsiveSrcset("boat-hardstand", [480, 800, 900], 900),
+    width: 900,
+    height: 600,
   },
   {
     number: "02",
@@ -24,6 +26,8 @@ const services = [
     copy: "Make room at home between trips. Store your caravan or trailer for a season or longer, with flexible terms and monthly billing.",
     image: "/images/trailer-storage.webp",
     srcset: responsiveSrcset("trailer-storage", [480, 800, 900], 900),
+    width: 900,
+    height: 600,
   },
   {
     number: "03",
@@ -32,6 +36,8 @@ const services = [
     copy: "Need room for a car, 4WD, ute, truck or kayak? Tell us what you want to store and we'll check the space you need.",
     image: "/images/boats-yard.webp",
     srcset: responsiveSrcset("boats-yard", [480, 800, 1100], 1100),
+    width: 1100,
+    height: 619,
   },
 ];
 
@@ -169,7 +175,7 @@ const faqs = [
             {services.map((service) => (
               <article class="service-card">
                 <div class="service-image">
-                  <img src={service.image} srcset={service.srcset} sizes="(max-width: 700px) 90vw, 33vw" alt={service.title} loading="lazy" />
+                  <img src={service.image} srcset={service.srcset} sizes="(max-width: 700px) 90vw, 33vw" alt={service.title} loading="lazy" width={service.width} height={service.height} />
                   <span class="service-number">{service.number}</span>
                 </div>
                 <div class="service-body">
@@ -185,7 +191,7 @@ const faqs = [
 
       <section id="why-us" class="why-section">
         <div class="why-photo">
-          <img src="/images/yard-boat.webp" srcset={responsiveSrcset("yard-boat", [480, 800, 1100], 1100)} sizes="(max-width: 700px) 100vw, 50vw" alt="Boat stored at the Span Farm Boat Yard" loading="lazy" />
+          <img src="/images/yard-boat.webp" srcset={responsiveSrcset("yard-boat", [480, 800, 1100], 1100)} sizes="(max-width: 700px) 100vw, 50vw" alt="Boat stored at the Span Farm Boat Yard" loading="lazy" width="1067" height="800" />
           <span class="photo-caption">20 Akatea Road · Glendene</span>
         </div>
         <div class="why-content section-pad">
@@ -224,7 +230,7 @@ const faqs = [
             <a class="text-link" href="https://maps.app.goo.gl/a359LycS4y4m8mbS9" target="_blank" rel="noreferrer">Open in Google Maps <span aria-hidden="true">↗</span></a>
           </div>
           <div class="location-image">
-            <img src="/images/glendene.webp" srcset={responsiveSrcset("glendene", [480, 800, 1100], 1100)} sizes="(max-width: 700px) 100vw, 50vw" alt="Auckland landscape near Glendene" loading="lazy" />
+            <img src="/images/glendene.webp" srcset={responsiveSrcset("glendene", [480, 800, 1100], 1100)} sizes="(max-width: 700px) 100vw, 50vw" alt="Auckland landscape near Glendene" loading="lazy" width="1100" height="734" />
             <div class="location-pin" aria-hidden="true"><span>20</span><small>AKATEA<br />ROAD</small></div>
           </div>
         </div>
@@ -244,7 +250,7 @@ const faqs = [
             </section>
 
             <figure class="yard-band">
-              <img src="/images/boats-yard.webp" srcset={responsiveSrcset("boats-yard", [480, 800, 1100], 1100)} sizes="(max-width: 700px) 100vw, 50vw" alt="Boats and trailers stored on the hardstand at Span Farm Boat Yard" loading="lazy" />
+              <img src="/images/boats-yard.webp" srcset={responsiveSrcset("boats-yard", [480, 800, 1100], 1100)} sizes="(max-width: 700px) 100vw, 50vw" alt="Boats and trailers stored on the hardstand at Span Farm Boat Yard" loading="lazy" width="1100" height="619" />
               <figcaption class="photo-caption">Hardstand · Span Farm Boat Yard, Glendene</figcaption>
             </figure>
 
